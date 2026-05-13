@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>index.html</title>
+    <link rel="stylesheet" href="form1.css">
+</head>
+<body>
+    <form action="https://formspree.io/f/mnjwlbjg" method="post">
+ <fieldset>
+        <legend>Informações Pessoais</legend>
+        <label>Nome
+            <input type="text" name="Nome"
+             value=""
+             size="25" maxlength="25"
+            placeholder="Digitar username do usuário" 
+            required>
+        </label>
+
+        <div>
+         <label for="">Data de Nascimento 
+            <input type="date">
+         </label>
+        </div>
+
+        <div>
+         <label for="">Idade
+            <input type="number">
+         </label>
+        </div>
+
+         
+
+    <div> <legend>Sexo Biológico</legend>
+        <label for="sexo">Masculino
+            <input type="radio" name="sexo">
+        </label>
+    </div>
+
+
+    <div>
+        <label for="sexo">Feminino
+            <input type="radio" name="sexo">
+        </label>
+    </div>
+
+
+    <div>
+        <label for="sexo">Não especificado
+            <input type="radio" name="sexo">
+        </label>
+    </div>
+    
+    <div>
+        <label for="sexo">Ignorado
+            <input type="radio" name="sexo">
+        </label>
+    </div>
+
+    <DIV>
+        <label>CPF
+            <input type="number" name="CPF"
+             value=""
+             size="15" maxlength="14"
+            placeholder="000.000.000-00" 
+            required>
+        </label>
+    </DIV>
+
+      
+
+    <div> <legend>Estado civil </legend>
+        <label for="estado civil"> Solteiro
+            <input type="radio" name="estado civil">
+        </label>
+    </div>
+
+
+    <div>
+        <label for="estado civil"> Casado 
+            <input type="radio" name="estado civil">
+        </label>
+    </div>
+
+    <div>
+        <label for="estado civil"> Viúvo
+            <input type="radio" name="estado civil">
+        </label>
+    </div>
+
+
+    <div>
+        <label for="estado civil"> Divorciado
+            <input type="radio" name="estado civil">
+        </label>
+    </div>
+    </fieldset>
+    
+    <fieldset>
+        <legend>Informações de Contato</legend>
+        <label for="">
+            Rua, n°   <input type="text">
+        </label>
+        <div></div>
+         <label for="">
+            Complemento:<input type="text">
+        </label>
+        <div></div>
+         <label for="">
+            Bairro  <input type="text">
+        </label>
+        <div> <label for="">
+            CEP  <input type="number"
+            name="CEP"
+             value=""
+             size="14" maxlength="13"
+            placeholder="00-00000-0000" 
+            required>
+        </label></div>
+       
+        <DIV><label for="uf"> Uf
+        <select name="uf" size="1">
+        <option selected disabled>Selecione</option>
+        <option value="">SP</option>
+        <option value="">AC</option>
+        <option value="">AM</option>
+        <option value="">AP</option>
+        <option value="">BA</option>
+        <option value="">CE</option>
+        <option value=">DF</option>
+        <option value="">ES</option>
+        <option value="">GO</option>
+        <option value="">MA</option>
+        <option value="">MG</option>
+        <option value="">MS</option
+        <option value="">MT</option>
+        <option value="">PA</option>
+        <option value="">PB</option>
+        <option value="">PE</option>
+        <option value="">PI</option>
+        <option value="">PR</option>
+        <option value="">RJ</option>
+        <option value="">RN</option>
+        <option value="">RO</option>
+        <option value="">RR</option>
+        <option value="">RS</option>
+        <option value="">SC</option>
+        <option value="">SE</option>
+        <option value="">TO</option>
+        </select>
+    </label></DIV>
+
+    <div> <label for="">
+            Celular <input type="number"
+            name="Celular"
+             value=""
+             size="14" maxlength="13"
+            placeholder="00-00000-0000" 
+            required>
+        </label></div>
+       
+        <div> <label for="">
+            E-mail  <input type="text"
+            name="E-mail"
+        </label></div>
+       <ul></ul>
+        <div>
+            <div> 
+            <label for="message">Comentários</label>
+<textarea id="message" name="message" rows="5" cols="80">
+</textarea>
+        </div>
+    </fieldset>
+   <button type="reset"> Limpar</button>
+    
+        <button type="submit"> Enviar</button>
+    </form>
+</body>
+</html>
